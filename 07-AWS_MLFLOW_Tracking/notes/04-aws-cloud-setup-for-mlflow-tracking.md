@@ -104,6 +104,8 @@ For this learning setup, the course uses administrator access so the user can wo
 - S3
 - EC2
 - related AWS services
+- iam
+- AmazonQDeveloperAccess
 
 > **Production note:** Do not normally give administrator access for a real project. Use **least-privilege permissions** and grant only the access required by the application.
 

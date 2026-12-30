@@ -175,6 +175,13 @@ This command tells Docker:
 
 So `docker run` is one of the most important beginner commands.
 
+#### Run `jenkins-dind` container:
+
+```bash
+docker pull jenkins-dind
+docker run -d -p 8080:8080 -p 50000:50000 --name my-jenkins jenkins-dind:latest
+```
+
 ## What `docker run` Usually Does
 
 When we use `docker run`, Docker generally performs these steps:

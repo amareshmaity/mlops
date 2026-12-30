@@ -6,6 +6,8 @@ Apache Airflow is an open source platform used to author, schedule, and monitor 
 
 For an AI engineer, this is important because most real systems are not a single script. A production ML system usually includes repeated data movement, preprocessing, training, validation, deployment, and monitoring.
 
+Read [documentation](https://airflow.apache.org/docs/apache-airflow/stable/index.html)
+
 ## Why Airflow Matters in MLOps
 
 In MLOps, many workflows must run repeatedly and reliably:

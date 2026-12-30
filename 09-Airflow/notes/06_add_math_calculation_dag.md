@@ -60,9 +60,8 @@ from datetime import datetime
 
 ## Main Idea Behind `XCom`
 
-This transcript introduces `XCom` in a more practical way.
+`XComs` (short for "cross-communication") allow Airflow tasks to talk to each other by sharing small amounts of data.
 
-`XCom` is used to pass small pieces of information from one task to another.
 
 In this example:
 
@@ -102,10 +101,15 @@ def start_number(**context):
     context["ti"].xcom_push(key="current_value", value=10)
     print("Starting number = 10")
 ```
+#### context:
+context is a Python dictionary that contains runtime metadata about the current execution of your DAG (Directed Acyclic Graph) and task.
+
+#### ti:
+`ti` refers specifically to the TaskInstance object. A TaskInstance represents a specific run of a task for a specific DAG run. It is the object that actually executes your code and tracks its lifecycle.
 
 ### What This Does
 
-- stores `10` in `XCom`
+- stores `10` as current_value in `XCom`
 - uses the key `current_value`
 - makes that value available to later tasks
 
