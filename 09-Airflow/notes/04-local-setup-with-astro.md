@@ -20,6 +20,12 @@ Before starting:
 
 <br/>
 
+Different ways to install airflow:
+1. [standalone](https://airflow.apache.org/docs/apache-airflow/stable/start.html)
+2. [astro cli](https://www.astronomer.io/docs/cli/v1.48/overview)
+
+![alt text](image.png)
+
 ### Install Astro CLI
 1. Open PowerShell or Command Prompt as an administrator.
 2. Run the following command:
